@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.1] - 2026-12-14
+
+### Added
+- 新增产品介绍：`intro/qtcloud-consult.md`（咨询云作为解决方案的孵化容器）与 `intro/qtconsult.md`（咨询作为与客户交互的入口）
+
 ## [0.1.0] - 2026-12-14
 
 ### Added
